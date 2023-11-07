@@ -4,27 +4,6 @@
 
 Am facut urmatoarele adaugiri in clasele din schelet:
 
-    * clasa ActorInputData - "public Double media_ratingurilor" =
-                      media ratingurilor videourilor in care actorul
-                      respectiv a jucat
-                             "private Integer number_of_awards" (cu
-                      getter si setter) = numarul total de premii
-                      ale unui actor
-                             "public int compareTo(ActorInputData o)" =
-                      functie care compara doi actori dupa criteriile
-                      "media ratingurilor" si "ordinea alfabetica a
-                      numelor" in aceasta ordine
-                             "public static Comparator<ActorInputData>
-                             AwardsComparator" = un obiect de tip
-                      Comparator, de fapt o clasa interna anonima care
-                      contine metoda "compare" ce compara doi actori
-                      dupa criteriile "number of awards" si "ordinea
-                      alfabetica a numelor", in aceasta ordine
-                             "public static Comparator<ActorInputData>
-                             NameComparator" = un obiect de tip
-                      Comparator, contine metoda "compare" ce compara
-                      doi actori in functie de ordinea alfabetica a
-                      numelor
     * clasa MovieInputData - "public Double average_rating" = media
                       tuturor ratingurilor unui film
                              "private Integer numar_voturi" (plus
@@ -253,7 +232,7 @@ Tables in the wiki:
  --- | ---
 | **Season** | "Double average_ratings" = media aritmetica a ratingurilor unui sezon |
 | **ActorInputData** | _**public Double media_ratingurilor**_ = media ratingurilor videourilor in care actorul respectiv a jucat<br><br>_**private Integer number_of_awards**_ (cu getter si setter) = numarul total de premii ale unui actor<br><br>_**public int compareTo(ActorInputData o)**_ = functie care compara doi actori dupa criteriile "media ratingurilor" si "ordinea alfabetica a numelor" in aceasta ordine<br><br>_**public static Comparator<ActorInputData> AwardsComparator**_ = un obiect de tip Comparator, de fapt o clasa interna anonima care contine metoda "compare" ce compara doi actori dupa criteriile "number of awards" si "ordinea alfabetica a numelor", in aceasta ordine<br><br>_**public static Comparator<ActorInputData> NameComparator**_ = un obiect de tip Comparator, contine metoda "compare" ce compara doi actori in functie de ordinea alfabetica a numelor |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+| MovieInputData | _**public Double average_rating**_ = media tuturor ratingurilor unui film<br><br>_**private Integer numar_voturi**_ (plus getter si setter) = numarul total de liste de "favorite" in care un film se gaseste<br><br>_**private Integer numar_vizualizari**_ (plus getter si setter) = numarul total de vizualizari ale unui film<br><br>_**public static Comparator<MovieInputData> RatingsComparator**_ = obiect de tip Comparator care incapsuleaza metoda "compare" ce compara doua filme dupa criteriile "average rating" si "ordinea alfabetica a titlurilor", in aceasta ordine<br><br>_**public static Comparator<MovieInputData> FavoriteComparator**_ = obiect de tip Comparator care incapsuleaza metoda "compare" ce compara doua filme dupa criteriile "numar de voturi" si "ordinea alfabetica a titlurilor", in aceasta ordine<br><br>_**public static Comparator<MovieInputData> DurationComparator**_ = obiect de tip Comparator care incapsuleaza metoda "compare" ce compara doua filme dupa criteriile "durata" si "ordinea alfabetica a titlurilor", in aceasta ordine<br><br>_**public static Comparator<MovieInputData> NumberViewsComparator**_ = obiect de tip Comparator care incapsuleaza metoda "compare" ce compara doua filme dupa criteriile "numar total de vizualizari" si "ordinea alfabetica a titlurilor", in aceasta ordine |
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
