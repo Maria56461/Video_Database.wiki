@@ -251,7 +251,7 @@ Tables in the wiki:
 
 | **Clasa creată** | **Descrierea conținutului relevant** |
  --- | ---
-| **Season** | "Double average_ratings" = media aritmetica a ratingurilor unui sezon |
+| ### Season | "Double average_ratings" = media aritmetica a ratingurilor unui sezon |
 | **ActorInputData** | "public Double media_ratingurilor" = media ratingurilor videourilor in care actorul respectiv a jucat<br>"private Integer number_of_awards" (cu getter si setter) = numarul total de premii ale unui actor<br>"public int compareTo(ActorInputData o)" = functie care compara doi actori dupa criteriile "media ratingurilor" si "ordinea alfabetica a numelor" in aceasta ordine<br>"public static Comparator<ActorInputData> AwardsComparator" = un obiect de tip Comparator, de fapt o clasa interna anonima care contine metoda "compare" ce compara doi actori dupa criteriile "number of awards" si "ordinea alfabetica a numelor", in aceasta ordine<br>"public static Comparator<ActorInputData> NameComparator" = un obiect de tip Comparator, contine metoda "compare" ce compara doi actori in functie de ordinea alfabetica a numelor |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
