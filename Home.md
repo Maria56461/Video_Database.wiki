@@ -2,21 +2,6 @@
 ## 1st Project - Object-Oriented Programming Course 
 ###  Barbu Maria-Alexandra, 325CD
 
-Am implementat urmatoarele noi clase:
-
-    * clasa CommandFavorite = contine metoda "comandafavorite" care gaseste in
-        lista de utilizatori din input utilizatorul care da comanda, apoi
-        parcurge lista sa de videouri vizualizate. Daca videoul din parametrii
-        comenzii a fost vizualizat si nu apare in lista de "favorite",
-        realizeaza inserarea sa.
-
-    * clasa CommandView - metoda "comanda_vizualizare" - incrementeaza numarul
-        de vizualizari ale unui video
-
-    * clasa CommandRating - metoda "comanda_rating" - adauga rating unui film/
-        sezon vizualizat, actualizeaza campurile de "number_of_ratings_movies"
-        si "number_of_ratings_seriale" ale userului
-
     * clasa QueryAverage - contine metoda "cautare_medie_ratinguri" - seteaza
         campurile "rating" (la seriale), "average_ratings" la sezoane,
         "average_rating" la filme si "media_ratingurilor" la actori.
@@ -150,7 +135,11 @@ Am implementat urmatoarele noi clase:
 
 | **Numele clasei Java** | **Descrierea metodei relevante** |
  --- | ---
-| CommandFavorite | * metoda _**comandafavorite**_ - gaseste in lista de utilizatori din input utilizatorul care da comanda, apoi parcurge lista sa de videouri vizualizate; daca videoul din parametrii comenzii a fost vizualizat si nu apare in lista de _favorite_, realizeaza inserarea sa |
+| **CommandFavorite** | metoda _**comandafavorite**_ - gaseste in lista de utilizatori din input utilizatorul care da comanda, apoi parcurge lista sa de videouri vizualizate; daca videoul din parametrii comenzii a fost vizualizat si nu apare in lista de _favorite_, realizeaza inserarea sa |
+| **CommandView** | metoda _**comanda_vizualizare**_ - incrementeaza numarul de vizualizari ale unui video |
+| **CommandRating** | metoda _**comanda_rating**_ - adauga rating unui film/sezon vizualizat, actualizeaza campurile de _number_of_ratings_movies_ si _number_of_ratings_seriale_ ale userului |
+| **QueryAverage** | metoda **_cautare_medie_ratinguri_** - seteaza campurile _rating_ (la seriale), _average_ratings_ la sezoane, _average_rating_ la filme si _media_ratingurilor_ la actori; realizeaza sortarea prin intermediul Comparatorului |
+
 
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
