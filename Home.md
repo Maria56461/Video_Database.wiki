@@ -2,11 +2,6 @@
 ## 1st Project - Object-Oriented Programming Course 
 ###  Barbu Maria-Alexandra, 325CD
 
-    * clasa QueryAverage - contine metoda "cautare_medie_ratinguri" - seteaza
-        campurile "rating" (la seriale), "average_ratings" la sezoane,
-        "average_rating" la filme si "media_ratingurilor" la actori.
-        Realizeaza sortarea prin intermediul Comparatorului.
-
     * clasa QueryAwards - metoda "cautare_premii" - calculeaza numarul total
         de premii ale unui actor, cauta in lista sa de premii acele premii
         specificate in comanda, seteaza campul "number_of_awards", foloseste
