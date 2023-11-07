@@ -150,7 +150,7 @@ Am implementat urmatoarele noi clase:
 
 | **Numele clasei Java** | **Descrierea metodei relevante** |
  --- | ---
-| CommandFavorite | metoda _**comandafavorite**_ gaseste in lista de utilizatori din input utilizatorul care da comanda, apoi parcurge lista sa de videouri vizualizate; daca videoul din parametrii comenzii a fost vizualizat si nu apare in lista de _favorite_, realizeaza inserarea sa |
+| CommandFavorite | * metoda _**comandafavorite**_ - gaseste in lista de utilizatori din input utilizatorul care da comanda, apoi parcurge lista sa de videouri vizualizate; daca videoul din parametrii comenzii a fost vizualizat si nu apare in lista de _favorite_, realizeaza inserarea sa |
 
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
