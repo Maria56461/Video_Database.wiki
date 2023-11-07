@@ -1,8 +1,8 @@
 Welcome to the Video_Database wiki!
-
-Barbu Maria-Alexandra, 325CD
-Tema1 - OOP
 ----------------------------------------------------------------------
+# Tema1 - OOP
+## Barbu Maria-Alexandra, 325CD
+
 Am facut urmatoarele adaugiri in clasele din schelet:
 
     * clasa Season - "Double average_ratings" = media aritmetica a
