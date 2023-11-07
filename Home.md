@@ -253,7 +253,7 @@ Tables in the wiki:
  --- | ---
 | Season | "Double average_ratings" = media aritmetica a ratingurilor unui sezon |
 | ActorInputData | "public Double media_ratingurilor" = media ratingurilor videourilor in care actorul respectiv a jucat
-                             "private Integer number_of_awards" (cu
+"private Integer number_of_awards" (cu
                       getter si setter) = numarul total de premii
                       ale unui actor
                              "public int compareTo(ActorInputData o)" =
