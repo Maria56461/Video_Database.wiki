@@ -1,7 +1,6 @@
-Welcome to the Video_Database wiki!
-----------------------------------------------------------------------
-# Tema1 - OOP
-## Barbu Maria-Alexandra, 325CD
+# Video Database 
+## 1st Project - Object-Oriented Programming Course 
+###  Barbu Maria-Alexandra, 325CD
 
 Am facut urmatoarele adaugiri in clasele din schelet:
 
