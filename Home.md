@@ -2,8 +2,6 @@
 ## 1st Project - Object-Oriented Programming Course 
 ###  Barbu Maria-Alexandra, 325CD
 
-Am facut urmatoarele adaugiri in clasele din schelet:
-
 Am implementat urmatoarele noi clase:
 
     * clasa CommandFavorite = contine metoda "comandafavorite" care gaseste in
@@ -133,7 +131,7 @@ Here comes my text. The next one is a set of steps:
 > text for a quote 
 
 
-#### Modified Java classes:
+#### Modified Java classes
 
 Am facut urmatoarele adaugiri in clasele din schelet:
 
@@ -145,6 +143,15 @@ Am facut urmatoarele adaugiri in clasele din schelet:
 | **SerialInputData** | _**public Double rating**_ = ratingul mediu al unui serial<br><br>_**private Integer numar_voturi**_ (plus getter si setter) = numarul de aparitii ale serialului in listele de _favorite_ ale utilizatorilor<br><br>_**private Integer duration**_ (plus getter si setter) = durata totala a unui serial<br><br>**_private Integer nr_views_** (plus getter si setter) = numarul total de vizualizari ale serialului respectiv<br><br>_**public static Comparator<SerialInputData> RatingsComparator**_ - contine metoda _compare_ care compara doua seriale dupa criteriile _rating_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>_**public static Comparator<SerialInputData> FavoriteComparator**_ - contine metoda _compare_ care compara doua seriale dupa criteriile _numar de voturi_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>_**public static Comparator<SerialInputData> DurationComparator**_ - contine metoda _compare_ care compara doua seriale dupa criteriile _durata_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>**_public static Comparator<SerialInputData> NrViewsComparator_** - contine metoda _compare_ care compara doua seriale dupa criteriile _numar vizualizari_ si _ordinea alfabetica a titlurilor_, in aceasta ordine |
 | **ShowInput** | _**private Double ratingg**_ (plus getter si setter) = rating-ul mediu al unui video<br><br>_**public static Comparator<ShowInput> RatinggComparator**_ - contine metoda _compare_ care compara doua videouri dupa criteriile _rating_ si _ordinea alfabetica a titlurilor_, in aceasta ordine |
 | **UserInputData** | **_public ArrayList<Integer> number_of_ratings_movies_** (plus getter si setter) = un ArrayList initializat cu valori nule care contine _1_ pe pozitia _i_ daca al _i_-lea film din lista de filme a primit rating de la userul respectiv<br><br>**_public ArrayList<ArrayList<Integer>> number_of_ratings_seriale_** (plus getter si setter) = un ArrayList de ArrayList-uri initializat cu valori nule care contine _1_ pe randul _i_ si coloana _j_ daca al _i_-lea serial din lista de seriale a primit rating pentru sezonul _j_<br><br>_**private Integer nr_total_ratinguri_date**_ (plus getter si setter) = numarul de ratinguri date pentru filme si seriale de catre userul respectiv<br><br>_**public static Comparator<UserInputData> NumberRatingsComparator**_ = contine metoda _compare_ ce compara doi useri dupa criteriile _numar total de ratinguri date_ si _ordinea alfabetica a username-ului_, in aceasta ordine |
+
+#### New Implemented classes
+
+Am implementat urmatoarele noi clase:
+
+| **Numele clasei Java** | **Descrierea metodei relevante** |
+ --- | ---
+| CommandFavorite | metoda _**comandafavorite**_ gaseste in lista de utilizatori din input utilizatorul care da comanda, apoi parcurge lista sa de videouri vizualizate; daca videoul din parametrii comenzii a fost vizualizat si nu apare in lista de _favorite_, realizeaza inserarea sa |
+
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
