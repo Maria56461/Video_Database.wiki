@@ -251,9 +251,9 @@ Here comes my text. The next one is a set of steps:
 
 Tables in the wiki:
 
-| **Information type** | **Description** |
+| **Clasa creată** | **Descrierea conținutului relevant** |
  --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
+| Season | "Double average_ratings" = media aritmetica a ratingurilor unui sezon |
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
