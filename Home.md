@@ -4,37 +4,6 @@
 
 Am facut urmatoarele adaugiri in clasele din schelet:
 
-    * clasa SerialInputData - "public Double rating" = ratingul mediu al
-                      unui serial
-                              "private Integer numar_voturi" (plus
-                              getter si setter) = numarul de aparitii
-                      ale serialului in listele de "favorite" ale
-                      utilizatorilor
-                              "private Integer duration" (plus getter si
-                              setter) = durata totala a unui serial
-                              "private Integer nr_views" (plus getter si
-                              setter) = numarul total de vizualizari ale
-                      serialului respectiv
-                              "public static Comparator<SerialInputData>
-                              RatingsComparator" - contine metoda
-                      "compare" care compara doua seriale dupa criteriile
-                      "rating" si "ordinea alfabetica a titlurilor", in
-                      aceasta ordine
-                              "public static Comparator<SerialInputData>
-                              FavoriteComparator" - contine metoda
-                      "compare" care compara doua seriale dupa criteriile
-                      "numar de voturi" si "ordinea alfabetica a
-                      titlurilor", in aceasta ordine
-                              "public static Comparator<SerialInputData>
-                              DurationComparator" - contine metoda
-                      "compare" care compara doua seriale dupa criteriile
-                      "durata" si "ordinea alfabetica a titlurilor", in
-                      aceasta ordine
-                              "public static Comparator<SerialInputData>
-                              NrViewsComparator" - contine metoda
-                      "compare" care compara doua seriale dupa criteriile
-                      "numar vizualizari" si "ordinea alfabetica a
-                      titlurilor", in aceasta ordine
     * clasa ShowInput - "private Double ratingg" (plus getter si setter) =
                       rating-ul mediu al unui video
                               "public static Comparator<ShowInput>
@@ -200,7 +169,9 @@ Tables in the wiki:
  --- | ---
 | **Season** | _**Double average_ratings**_ = media aritmetica a ratingurilor unui sezon |
 | **ActorInputData** | _**public Double media_ratingurilor**_ = media ratingurilor videourilor in care actorul respectiv a jucat<br><br>_**private Integer number_of_awards**_ (cu getter si setter) = numarul total de premii ale unui actor<br><br>_**public int compareTo(ActorInputData o)**_ = functie care compara doi actori dupa criteriile _media ratingurilor_ si _ordinea alfabetica a numelor_ in aceasta ordine<br><br>_**public static Comparator<ActorInputData> AwardsComparator**_ = un obiect de tip _Comparator_, de fapt o clasa interna anonima care contine metoda _compare_ ce compara doi actori dupa criteriile _number of awards_ si _ordinea alfabetica a numelor_, in aceasta ordine<br><br>_**public static Comparator<ActorInputData> NameComparator**_ = un obiect de tip _Comparator_, contine metoda _compare_ ce compara doi actori in functie de ordinea alfabetica a numelor |
-| **MovieInputData** | _**public Double average_rating**_ = media tuturor ratingurilor unui film<br><br>_**private Integer numar_voturi**_ (plus getter si setter) = numarul total de liste de _favorite_ in care un film se gaseste<br><br>_**private Integer numar_vizualizari**_ (plus getter si setter) = numarul total de vizualizari ale unui film<br><br>_**public static Comparator<MovieInputData> RatingsComparator**_ = obiect de tip _Comparator_ care incapsuleaza metoda _compare_ ce compara doua filme dupa criteriile _average rating_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>_**public static Comparator<MovieInputData> FavoriteComparator**_ = obiect de tip _Comparator_ care incapsuleaza metoda _compare_ ce compara doua filme dupa criteriile _numar de voturi_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>_**public static Comparator<MovieInputData> DurationComparator**_ = obiect de tip _Comparator_ care incapsuleaza metoda _compare_ ce compara doua filme dupa criteriile _durata_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>_**public static Comparator<MovieInputData> NumberViewsComparator**_ = obiect de tip _Comparator_ care incapsuleaza metoda _compare_ ce compara doua filme dupa criteriile _numar total de vizualizari_ si _ordinea alfabetica a titlurilor_, in aceasta ordine | **SerialInputData** | _**public Double rating**_ = ratingul mediu al unui serial<br><br>_**private Integer numar_voturi**_ (plus getter si setter) = numarul de aparitii ale serialului in listele de _favorite_ ale utilizatorilor<br><br>_**private Integer duration**_ (plus getter si setter) = durata totala a unui serial<br><br>**_private Integer nr_views_** (plus getter si setter) = numarul total de vizualizari ale serialului respectiv<br><br>_**public static Comparator<SerialInputData> RatingsComparator**_ - contine metoda _compare_ care compara doua seriale dupa criteriile _rating_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>_**public static Comparator<SerialInputData> FavoriteComparator**_ - contine metoda _compare_ care compara doua seriale dupa criteriile _numar de voturi_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>_**public static Comparator<SerialInputData> DurationComparator**_ - contine metoda _compare_ care compara doua seriale dupa criteriile _durata_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>**_public static Comparator<SerialInputData> NrViewsComparator_** - contine metoda _compare_ care compara doua seriale dupa criteriile _numar vizualizari_ si _ordinea alfabetica a titlurilor_, in aceasta ordine |
+| **MovieInputData** | _**public Double average_rating**_ = media tuturor ratingurilor unui film<br><br>_**private Integer numar_voturi**_ (plus getter si setter) = numarul total de liste de _favorite_ in care un film se gaseste<br><br>_**private Integer numar_vizualizari**_ (plus getter si setter) = numarul total de vizualizari ale unui film<br><br>_**public static Comparator<MovieInputData> RatingsComparator**_ = obiect de tip _Comparator_ care incapsuleaza metoda _compare_ ce compara doua filme dupa criteriile _average rating_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>_**public static Comparator<MovieInputData> FavoriteComparator**_ = obiect de tip _Comparator_ care incapsuleaza metoda _compare_ ce compara doua filme dupa criteriile _numar de voturi_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>_**public static Comparator<MovieInputData> DurationComparator**_ = obiect de tip _Comparator_ care incapsuleaza metoda _compare_ ce compara doua filme dupa criteriile _durata_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>_**public static Comparator<MovieInputData> NumberViewsComparator**_ = obiect de tip _Comparator_ care incapsuleaza metoda _compare_ ce compara doua filme dupa criteriile _numar total de vizualizari_ si _ordinea alfabetica a titlurilor_, in aceasta ordine |
+| **SerialInputData** | _**public Double rating**_ = ratingul mediu al unui serial<br><br>_**private Integer numar_voturi**_ (plus getter si setter) = numarul de aparitii ale serialului in listele de _favorite_ ale utilizatorilor<br><br>_**private Integer duration**_ (plus getter si setter) = durata totala a unui serial<br><br>**_private Integer nr_views_** (plus getter si setter) = numarul total de vizualizari ale serialului respectiv<br><br>_**public static Comparator<SerialInputData> RatingsComparator**_ - contine metoda _compare_ care compara doua seriale dupa criteriile _rating_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>_**public static Comparator<SerialInputData> FavoriteComparator**_ - contine metoda _compare_ care compara doua seriale dupa criteriile _numar de voturi_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>_**public static Comparator<SerialInputData> DurationComparator**_ - contine metoda _compare_ care compara doua seriale dupa criteriile _durata_ si _ordinea alfabetica a titlurilor_, in aceasta ordine<br><br>**_public static Comparator<SerialInputData> NrViewsComparator_** - contine metoda _compare_ care compara doua seriale dupa criteriile _numar vizualizari_ si _ordinea alfabetica a titlurilor_, in aceasta ordine |
+| _**ShowInput**_ | _**private Double ratingg**_ (plus getter si setter) = rating-ul mediu al unui video<br><br>_**public static Comparator<ShowInput> RatinggComparator**_ - contine metoda _compare_ care compara doua videouri dupa criteriile _rating_ si _ordinea alfabetica a titlurilor_, in aceasta ordine |
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
