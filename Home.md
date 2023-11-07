@@ -4,8 +4,6 @@
 
 Am facut urmatoarele adaugiri in clasele din schelet:
 
-    * clasa Season - "Double average_ratings" = media aritmetica a
-                      ratingurilor unui sezon
     * clasa ActorInputData - "public Double media_ratingurilor" =
                       media ratingurilor videourilor in care actorul
                       respectiv a jucat
@@ -254,7 +252,27 @@ Tables in the wiki:
 | **Clasa creată** | **Descrierea conținutului relevant** |
  --- | ---
 | Season | "Double average_ratings" = media aritmetica a ratingurilor unui sezon |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
+| ActorInputData | "public Double media_ratingurilor" =
+                      media ratingurilor videourilor in care actorul
+                      respectiv a jucat
+                             "private Integer number_of_awards" (cu
+                      getter si setter) = numarul total de premii
+                      ale unui actor
+                             "public int compareTo(ActorInputData o)" =
+                      functie care compara doi actori dupa criteriile
+                      "media ratingurilor" si "ordinea alfabetica a
+                      numelor" in aceasta ordine
+                             "public static Comparator<ActorInputData>
+                             AwardsComparator" = un obiect de tip
+                      Comparator, de fapt o clasa interna anonima care
+                      contine metoda "compare" ce compara doi actori
+                      dupa criteriile "number of awards" si "ordinea
+                      alfabetica a numelor", in aceasta ordine
+                             "public static Comparator<ActorInputData>
+                             NameComparator" = un obiect de tip
+                      Comparator, contine metoda "compare" ce compara
+                      doi actori in functie de ordinea alfabetica a
+                      numelor |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
