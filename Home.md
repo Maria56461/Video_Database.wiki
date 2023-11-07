@@ -4,27 +4,6 @@
 
 Am facut urmatoarele adaugiri in clasele din schelet:
 
-    * clasa UserInputData - "public ArrayList<Integer>
-                             number_of_ratings_movies" (plus getter si
-                             setter) = un ArrayList initializat cu valori
-                      nule care contine "1" pe pozitia "i" daca al "i"-lea
-                      film din lista de filme a primit rating de la userul
-                      respectiv
-                            "public ArrayList<ArrayList<Integer>>
-                            number_of_ratings_seriale" (plus getter si
-                            setter) = un ArrayList de ArrayList-uri
-                      initializat cu valori nule care contine "1" pe randul
-                      "i" si coloana "j" daca al "i"-lea serial din lista
-                      de seriale a primit rating pentru sezonul "j"
-                            "private Integer nr_total_ratinguri_date" (plus
-                            getter si setter) = numarul de ratinguri date
-                      pentru filme si seriale de catre userul respectiv
-                            "public static Comparator<UserInputData>
-                            NumberRatingsComparator" = contine metoda
-                      "compare" ce compara doi useri dupa criteriile
-                      "numar total de ratinguri date" si "ordinea alfabetica
-                      a username-ului", in aceasta ordine
-
 Am implementat urmatoarele noi clase:
 
     * clasa CommandFavorite = contine metoda "comandafavorite" care gaseste in
@@ -153,10 +132,10 @@ Here comes my text. The next one is a set of steps:
 
 > text for a quote 
 
-| col1 | col2| col3 |
---- | --- | ---
 
-Tables in the wiki:
+#### Modified Java classes:
+
+Am facut urmatoarele adaugiri in clasele din schelet:
 
 | **Clasa creată** | **Descrierea conținutului relevant** |
  --- | ---
