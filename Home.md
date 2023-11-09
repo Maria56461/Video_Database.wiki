@@ -3,18 +3,10 @@
 ###  Barbu Maria-Alexandra, 325CD
 [mariabarbu27@yahoo.com](mailto:mariabarbu27@yahoo.com)
 
-https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/This-is-My-First-Page-Here
-
-
 # Table of Contents
-1. [Modified Java Classes](###Modified-Java-Classes)
-2. [New Implemented Classes](###New-Implemented-Classes)
+1. [Modified Java Classes](#Modified-Java-Classes)
+2. [New Implemented Classes](#new-Implemented-Classes)
 
-Here comes my text. The next one is a set of steps:
-1. Step 1.
-2. Step 2....
-
-[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 * 1. 1. 1. 
 1. 
 1. 
