@@ -2,11 +2,6 @@
 ## 1st Project - Object-Oriented Programming Course 
 ###  Barbu Maria-Alexandra, 325CD
 
-    * clasa QueryAwards - metoda "cautare_premii" - calculeaza numarul total
-        de premii ale unui actor, cauta in lista sa de premii acele premii
-        specificate in comanda, seteaza campul "number_of_awards", foloseste
-        Comparator pentru a realiza sortarea ceruta
-
     * clasa QueryFilterDescription - contine metoda "cautare_cuvinte_cheie" -
         cauta in descrierea actorului cuvintele cheie din comanda, le adauga
         pe cele gasite intr-o lista, elimina duplicatele din lista prin
@@ -134,6 +129,8 @@ Am implementat urmatoarele noi clase:
 | **CommandView** | metoda _**comanda_vizualizare**_ - incrementeaza numarul de vizualizari ale unui video |
 | **CommandRating** | metoda _**comanda_rating**_ - adauga rating unui film/sezon vizualizat, actualizeaza campurile de _number_of_ratings_movies_ si _number_of_ratings_seriale_ ale userului |
 | **QueryAverage** | metoda **_cautare_medie_ratinguri_** - seteaza campurile _rating_ (la seriale), _average_ratings_ la sezoane, _average_rating_ la filme si _media_ratingurilor_ la actori; realizeaza sortarea prin intermediul Comparatorului |
+| **QueryAwards** | metoda _**cautare_premii**_ - calculeaza numarul total de premii ale unui actor, cauta in lista sa de premii acele premii specificate in comanda, seteaza campul _number_of_awards_, foloseste Comparator pentru a realiza sortarea ceruta |
+| **QueryFilterDescription** | metoda _**cautare_cuvinte_cheie**_ - cauta in descrierea actorului cuvintele cheie din comanda, le adauga pe cele gasite intr-o lista, elimina duplicatele din lista prin intermediul clasei _HashSet_; daca lista contine exact atatea cuvinte cate sunt in filtrul comenzii, adaug actorul intr-o lista de actori cautati, pe care in final o sortez folosind un Comparator; am folosit metoda _split_ pentru a parcurge cuvant cu cuvant descrierea fiecarui actor |
 
 
 
