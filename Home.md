@@ -3,16 +3,11 @@
 ###  Barbu Maria-Alexandra, 325CD
 [mariabarbu27@yahoo.com](mailto:mariabarbu27@yahoo.com)
 
-# Table of Contents
+## Table of Contents
 1. [Modified Java Classes](#Modified-Java-Classes)
 2. [New Implemented Classes](#new-Implemented-Classes)
 
-* 1. 1. 1. 
-1. 
-1. 
-
-> text for a quote 
-
+> Success is the sum of small efforts, repeated day in and day out. — Robert Collier 
 
 ### Modified Java Classes
 
