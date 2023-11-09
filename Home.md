@@ -16,7 +16,7 @@
 > Success is the sum of small efforts, repeated day in and day out. — Robert Collier 
 
 ## Project Overview
-This is a **Java** project that implements an **_online database_** of information related to viewed and rated films/tv-shows where users can receive recommendations based on their preferences. 
+This is a **Java** project that implements an **_online database_** of information related to viewed and rated films/tv-shows where users can receive recommendations based on their preferences ([IMDb](https://www.imdb.com/)-like platform).
 
 ## Implementation Issues
 ### Modified Java Classes
@@ -61,10 +61,4 @@ Mesajul intors de fiecare actiune a fost adaugat in _arrayResult_ prin intermedi
 
 ## Testing
 
-![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
-
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
-      </a>
-</div>
+![image](![image](https://github.com/Maria56461/Video_Database/assets/56951036/49f1ad83-0d9d-492f-b51e-8badfc8e2b3c))
