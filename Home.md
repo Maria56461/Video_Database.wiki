@@ -4,11 +4,17 @@
 [mariabarbu27@yahoo.com](mailto:mariabarbu27@yahoo.com)
 
 ## Table of Contents
-1. [Implementation Issues](#Implementation-Issues)
-1.1 [Modified Java Classes](#Modified-Java-Classes)
-2. [New Implemented Classes](#new-Implemented-Classes)
+1. [Project Overview](#Project-Overview)
+2. [Implementation Issues](#Implementation-Issues)
+
+      2.1 [Modified Java Classes](#Modified-Java-Classes)
+      2.2 [New Implemented Classes](#new-Implemented-Classes)
+
+3. [Testing](#Testing)
 
 > Success is the sum of small efforts, repeated day in and day out. — Robert Collier 
+
+## Project Overview
 ## Implementation Issues
 ### Modified Java Classes
 
@@ -49,6 +55,8 @@ Am implementat urmatoarele noi clase:
 In clasa Main am parcurs lista de comenzi din input, si, in functie de parametrii actiunii respective, am apelat functia corespunzatoare dintr-una din clasele create si mentionate mai sus. 
 
 Mesajul intors de fiecare actiune a fost adaugat in _arrayResult_ prin intermediul functiei _writeFile_.
+
+## Testing
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
