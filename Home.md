@@ -18,6 +18,8 @@
 ## Project Overview
 This is a **Java** project that implements an **_online database_** of information related to viewed and rated films/tv-shows where users can receive recommendations based on their preferences ([IMDb](https://www.imdb.com/)-like platform).
 
+Detailed architecture and general flow information can be found here: [VideoDatabse](https://ocw.cs.pub.ro/courses/poo-ca-cd/arhiva/teme/2020/tema).
+
 ## Implementation Issues
 ### Modified Java Classes
 
