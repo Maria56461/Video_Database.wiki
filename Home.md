@@ -2,37 +2,6 @@
 ## 1st Project - Object-Oriented Programming Course 
 ###  Barbu Maria-Alexandra, 325CD
 
-    * clasa RecommendationPopular - contine metoda "recomanda_popular", care
-        seteaza numarul de vizualizari ale fiecarui film/serial, apoi
-        calculeaza numarul de vizualizari pentru fiecare gen in parte
-        si introduce aceste informatii intr-un Map de tipul (gen, nr.
-        vizualizari). Adauga si intr-o lista numarul de vizualizari pt.
-        fiecare gen, iar prin intermediul acesteia construieste o alta
-        lista cu toate genurile de videouri, de la cel mai popular gen
-        in jos. Realizeaza o lista cu toate videourile nevizualizate de
-        userul din parametrii actiunii, apoi cauta primul video
-        nevizualizat din cel mai popular gen (daca exista, daca nu, trece
-        la urmatorul gen din lista samd).
-
-    * clasa RecommendationFavorite - contine metoda "recomanda_favorite",
-        care construieste o lista cu toate videourile nevizualizate de
-        userul din parametrii actiunii, apoi o lista cu numarul de aparitii
-        in listele de "favorite" ale fiecarui video dintre cele
-        nevizualizate, sorteaza lista si apoi gaseste primul video din
-        baza de date care are acel numar maxim de voturi calculat anterior.
-
-    * clasa RecommendationSearch - contine metoda "recomanda_gen", care
-        construieste o lista cu toate videourile nevizualizate de userul
-        din comanda, apoi o alta lista cu toate videourile nevizualizate
-        din genul cerut, in final sorteaza lista dupa rating.
-
-In clasa Main am parcurs lista de comenzi din input, si, in functie
-de parametrii actiunii respective, am apelat functia corespunzatoare
-dintr-una din clasele create si mentionate mai sus. Mesajul intors de
-fiecare actiune a fost adaugat in "arrayResult" prin intermediul
-functiei "writeFile".
-
-
 https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/This-is-My-First-Page-Here
 
 
@@ -55,7 +24,7 @@ Here comes my text. The next one is a set of steps:
 > text for a quote 
 
 
-#### Modified Java classes
+### Modified Java classes
 
 Am facut urmatoarele adaugiri in clasele din schelet:
 
@@ -68,7 +37,7 @@ Am facut urmatoarele adaugiri in clasele din schelet:
 | **ShowInput** | _**private Double ratingg**_ (plus getter si setter) = rating-ul mediu al unui video<br><br>_**public static Comparator<ShowInput> RatinggComparator**_ - contine metoda _compare_ care compara doua videouri dupa criteriile _rating_ si _ordinea alfabetica a titlurilor_, in aceasta ordine |
 | **UserInputData** | **_public ArrayList<Integer> number_of_ratings_movies_** (plus getter si setter) = un ArrayList initializat cu valori nule care contine _1_ pe pozitia _i_ daca al _i_-lea film din lista de filme a primit rating de la userul respectiv<br><br>**_public ArrayList<ArrayList<Integer>> number_of_ratings_seriale_** (plus getter si setter) = un ArrayList de ArrayList-uri initializat cu valori nule care contine _1_ pe randul _i_ si coloana _j_ daca al _i_-lea serial din lista de seriale a primit rating pentru sezonul _j_<br><br>_**private Integer nr_total_ratinguri_date**_ (plus getter si setter) = numarul de ratinguri date pentru filme si seriale de catre userul respectiv<br><br>_**public static Comparator<UserInputData> NumberRatingsComparator**_ = contine metoda _compare_ ce compara doi useri dupa criteriile _numar total de ratinguri date_ si _ordinea alfabetica a username-ului_, in aceasta ordine |
 
-#### New Implemented classes
+### New Implemented classes
 
 Am implementat urmatoarele noi clase:
 
@@ -82,14 +51,20 @@ Am implementat urmatoarele noi clase:
 | **QueryFilterDescription** | metoda _**cautare_cuvinte_cheie**_ - cauta in descrierea actorului cuvintele cheie din comanda, le adauga pe cele gasite intr-o lista, elimina duplicatele din lista prin intermediul clasei _HashSet_; daca lista contine exact atatea cuvinte cate sunt in filtrul comenzii, adaug actorul intr-o lista de actori cautati, pe care in final o sortez folosind un _Comparator_; am folosit metoda _split_ pentru a parcurge cuvant cu cuvant descrierea fiecarui actor |
 | **QueryVideosRating** | metoda _**cauta_videouri_rating**_ - mai intai seteaza rating-ul mediu pentru fiecare video (exact ca in metoda din _QueryAverage_), apoi parcurge lista de filme/seriale si le adauga intr-o lista pe cele care au anul si genul din comanda; am considerat si cazurile in care ambele filtre sunt nule (sau cel putin unul dintre ele); in final, metoda sorteaza filmele/ serialele folosind un _Comparator_ |
 | **QueryVideosFavorite** | metoda _**cauta_videouri_favorite**_ - parcurge lista de filme/seriale, apoi parcurge toate listele de _favorite_ si numara aparitiile unui video prin liste; seteaza campul _numar de voturi_ atat pentru filme, cat si pentru seriale; adaug intr-o lista toate filmele/ serialele care au toate genurile si anul din comanda (din nou, cazuri pentru filtre nule) si sortez lista prin intermediul _Comparatorului_ dupa cele doua criterii din enunt |
-| **QueryVideosLongest** | metoda **_cauta_videouri_durata_** - seteaza campul de "durata" al fiecarui serial si, exact ca la metodele precedente, adauga intr-o lista toate filmele/serialele care respecta cele doua filtre (an si genuri); in final, sortare |
+| **QueryVideosLongest** | metoda **_cauta_videouri_durata_** - seteaza campul de _durata_ al fiecarui serial si, exact ca la metodele precedente, adauga intr-o lista toate filmele/serialele care respecta cele doua filtre (an si genuri); in final, sortare |
 | **QueryVideosMostViewed** | metoda _**cauta_videouri_vizualizari**_ - seteaza numarul total de vizualizari al fiecarui film/serial, adauga intr-o lista filmele/ serialele care au anul si genurile din filtre, in final realizeaza o sortare avand ca prim criteriu numarul de vizualizari |
 | **QueryUsersRatings** | metoda **_cauta_users_** - seteaza campul _nr_total_ratinguri_date_ al fiecarui user si realizeaza o sortare a utilizatorilor in functie de numarul de ratinguri date |
-| **RecommendationStandard** | metoda _recomanda_primul_nevazut_ - parcurge lista de filme, apoi pe cea de seriale din baza de date pana cand gaseste un video nevizualizat |
+| **RecommendationStandard** | metoda **_recomanda_primul_nevazut_** - parcurge lista de filme, apoi pe cea de seriale din baza de date pana cand gaseste un video nevizualizat |
 | **RecommendationBestUnseen** | metoda _**recomanda_best_unseen**_ - formeaza o lista cu toate videourile nevizualizate de userul din comanda, seteaza campul de _rating_ din clasa _ShowInput_, calculeaza cel mai bun rating si intoarce primul video din baza de date care are ratingul egal cu cel calculat |
-| 
+| **RecommendationPopular** | metoda _**recomanda_popular**_ - seteaza numarul de vizualizari ale fiecarui film/serial, apoi calculeaza numarul de vizualizari pentru fiecare gen in parte si introduce aceste informatii intr-un _Map_ de tipul _(gen, nr. vizualizari)_; adauga si intr-o lista numarul de vizualizari pt. fiecare gen, iar prin intermediul acesteia construieste o alta lista cu toate genurile de videouri, de la cel mai popular gen in jos; realizeaza o lista cu toate videourile nevizualizate de userul din parametrii actiunii, apoi cauta primul video nevizualizat din cel mai popular gen (daca exista, daca nu, trece la urmatorul gen din lista samd) |
+| **RecommendationFavorite** | metoda **_recomanda_favorite_** - construieste o lista cu toate videourile nevizualizate de userul din parametrii actiunii, apoi o lista cu numarul de aparitii in listele de _favorite_ ale fiecarui video dintre cele nevizualizate, sorteaza lista si apoi gaseste primul video din baza de date care are acel numar maxim de voturi calculat anterior |
+| **RecommendationSearch** | metoda **_recomanda_gen_** - construieste o lista cu toate videourile nevizualizate de userul din comanda, apoi o alta lista cu toate videourile nevizualizate din genul cerut, in final sorteaza lista dupa rating |
 
-
+In clasa Main am parcurs lista de comenzi din input, si, in functie
+de parametrii actiunii respective, am apelat functia corespunzatoare
+dintr-una din clasele create si mentionate mai sus. Mesajul intors de
+fiecare actiune a fost adaugat in "arrayResult" prin intermediul
+functiei "writeFile".
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
