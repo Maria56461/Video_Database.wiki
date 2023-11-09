@@ -61,4 +61,4 @@ Mesajul intors de fiecare actiune a fost adaugat in _arrayResult_ prin intermedi
 
 ## Testing
 
-![image](![image](https://github.com/Maria56461/Video_Database/assets/56951036/49f1ad83-0d9d-492f-b51e-8badfc8e2b3c))
+![image](![image](https://www.google.com/imgres?imgurl=https%3A%2F%2Fsprcdn-assets.sprinklr.com%2F674%2F8b955864-7307-4d41-8ded-c194170f5305-2729152590.jpg&tbnid=qtvyFya5l0DoNM&vet=12ahUKEwja8evz77aCAxVWl_0HHc67CIkQMygIegQIARBe..i&imgrefurl=https%3A%2F%2Fcommunity-imdb.sprinklr.com%2Fconversations%2Fimdbcom%2Fimdb-user-ratings-page-redesign%2F64220f80ac2f711237475865&docid=XmxLDCuhluWpJM&w=1440&h=425&q=imdb&ved=2ahUKEwja8evz77aCAxVWl_0HHc67CIkQMygIegQIARBe))
