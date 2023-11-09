@@ -2,16 +2,14 @@
 ## 1st Project - Object-Oriented Programming Course 
 ###  Barbu Maria-Alexandra, 325CD
 [mariabarbu27@yahoo.com](mailto:mariabarbu27@yahoo.com)
+
 https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/This-is-My-First-Page-Here
 
 
 # Table of Contents
-1. [My Topic Title](#My-Topic-Title)
-2. [My topic subtitle](#my-topic-subtitle)
+1. [Modified Java classes](### Modified Java classes)
+2. [New Implemented classes](### New Implemented classes)
 
-
-# My Topic Title
-## My topic subtitle
 Here comes my text. The next one is a set of steps:
 1. Step 1.
 2. Step 2....
