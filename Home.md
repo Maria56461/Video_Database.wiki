@@ -8,6 +8,7 @@
 2. [Implementation Issues](#Implementation-Issues)
 
       2.1 [Modified Java Classes](#Modified-Java-Classes)
+
       2.2 [New Implemented Classes](#new-Implemented-Classes)
 
 3. [Testing](#Testing)
@@ -15,6 +16,8 @@
 > Success is the sum of small efforts, repeated day in and day out. — Robert Collier 
 
 ## Project Overview
+This is a **Java** project that implements an **_online database_** of information related to viewed and rated films/tv-shows where users can receive recommendations based on their preferences. 
+
 ## Implementation Issues
 ### Modified Java Classes
 
