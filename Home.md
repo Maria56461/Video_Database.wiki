@@ -4,11 +4,12 @@
 [mariabarbu27@yahoo.com](mailto:mariabarbu27@yahoo.com)
 
 ## Table of Contents
-1. [Modified Java Classes](#Modified-Java-Classes)
+1. [Implementation Issues](#Implementation-Issues)
+1.1 [Modified Java Classes](#Modified-Java-Classes)
 2. [New Implemented Classes](#new-Implemented-Classes)
 
 > Success is the sum of small efforts, repeated day in and day out. — Robert Collier 
-
+## Implementation Issues
 ### Modified Java Classes
 
 Am facut urmatoarele adaugiri in clasele din schelet:
@@ -45,7 +46,9 @@ Am implementat urmatoarele noi clase:
 | **RecommendationFavorite** | metoda **_recomanda_favorite_** - construieste o lista cu toate videourile nevizualizate de userul din parametrii actiunii, apoi o lista cu numarul de aparitii in listele de _favorite_ ale fiecarui video dintre cele nevizualizate, sorteaza lista si apoi gaseste primul video din baza de date care are acel numar maxim de voturi calculat anterior |
 | **RecommendationSearch** | metoda **_recomanda_gen_** - construieste o lista cu toate videourile nevizualizate de userul din comanda, apoi o alta lista cu toate videourile nevizualizate din genul cerut, in final sorteaza lista dupa rating |
 
-In clasa Main am parcurs lista de comenzi din input, si, in functie de parametrii actiunii respective, am apelat functia corespunzatoare dintr-una din clasele create si mentionate mai sus. Mesajul intors de fiecare actiune a fost adaugat in _arrayResult_ prin intermediul functiei _writeFile_.
+In clasa Main am parcurs lista de comenzi din input, si, in functie de parametrii actiunii respective, am apelat functia corespunzatoare dintr-una din clasele create si mentionate mai sus. 
+
+Mesajul intors de fiecare actiune a fost adaugat in _arrayResult_ prin intermediul functiei _writeFile_.
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
