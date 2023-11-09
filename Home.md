@@ -7,8 +7,8 @@ https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/w
 
 
 # Table of Contents
-1. [Modified Java classes](### Modified Java classes)
-2. [New Implemented classes](### New Implemented classes)
+1. [Modified Java Classes](###Modified-Java-Classes)
+2. [New Implemented Classes](###New-Implemented-Classes)
 
 Here comes my text. The next one is a set of steps:
 1. Step 1.
@@ -22,7 +22,7 @@ Here comes my text. The next one is a set of steps:
 > text for a quote 
 
 
-### Modified Java classes
+### Modified Java Classes
 
 Am facut urmatoarele adaugiri in clasele din schelet:
 
@@ -35,7 +35,7 @@ Am facut urmatoarele adaugiri in clasele din schelet:
 | **ShowInput** | _**private Double ratingg**_ (plus getter si setter) = rating-ul mediu al unui video<br><br>_**public static Comparator<ShowInput> RatinggComparator**_ - contine metoda _compare_ care compara doua videouri dupa criteriile _rating_ si _ordinea alfabetica a titlurilor_, in aceasta ordine |
 | **UserInputData** | **_public ArrayList<Integer> number_of_ratings_movies_** (plus getter si setter) = un ArrayList initializat cu valori nule care contine _1_ pe pozitia _i_ daca al _i_-lea film din lista de filme a primit rating de la userul respectiv<br><br>**_public ArrayList<ArrayList<Integer>> number_of_ratings_seriale_** (plus getter si setter) = un ArrayList de ArrayList-uri initializat cu valori nule care contine _1_ pe randul _i_ si coloana _j_ daca al _i_-lea serial din lista de seriale a primit rating pentru sezonul _j_<br><br>_**private Integer nr_total_ratinguri_date**_ (plus getter si setter) = numarul de ratinguri date pentru filme si seriale de catre userul respectiv<br><br>_**public static Comparator<UserInputData> NumberRatingsComparator**_ = contine metoda _compare_ ce compara doi useri dupa criteriile _numar total de ratinguri date_ si _ordinea alfabetica a username-ului_, in aceasta ordine |
 
-### New Implemented classes
+### New Implemented Classes
 
 Am implementat urmatoarele noi clase:
 
