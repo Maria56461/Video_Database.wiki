@@ -2,57 +2,6 @@
 ## 1st Project - Object-Oriented Programming Course 
 ###  Barbu Maria-Alexandra, 325CD
 
-    * clasa QueryFilterDescription - contine metoda "cautare_cuvinte_cheie" -
-        cauta in descrierea actorului cuvintele cheie din comanda, le adauga
-        pe cele gasite intr-o lista, elimina duplicatele din lista prin
-        intermediul clasei HashSet. Daca lista contine exact atatea cuvinte
-        cate sunt in filtrul comenzii, adaug actorul intr-o lista de actori
-        cautati, pe care in final o sortez folosind un Comparator. Am
-        folosit metoda "split" pentru a parcurge cuvant cu cuvant descrierea
-        fiecarui actor.
-
-    * clasa QueryVideosRating - contine metoda "cauta_videouri_rating" - mai
-        intai seteaza rating-ul mediu pentru fiecare video (exact ca in metoda
-        din QueryAverage), apoi parcurge lista de filme/seriale si le adauga
-        intr-o lista pe cele care au anul si genul din comanda. Am considerat
-        si cazurile in care ambele filtre sunt nule (sau cel putin unul dintre
-        ele). In final, metoda sorteaza filmele/ serialele folosind un
-        Comparator.
-
-    * clasa QueryVideosFavorite - contine metoda "cauta_videouri_favorite"
-        care parcurge lista de filme/seriale, apoi parcurge toate listele
-        de "favorite" si numara aparitiile unui video prin liste. Seteaza
-        campul "numar de voturi" atat pentru filme, cat si pentru seriale.
-        Adaug intr-o lista toate filmele/ serialele care au toate genurile
-        si anul din comanda (din nou, cazuri pentru filtre nule) si sortez
-        lista prin intermediul Comparatorului dupa cele doua criterii din
-        enunt.
-
-    * clasa QueryVideosLongest - contine metoda "cauta_videouri_durata",
-        care seteaza campul de "durata" al fiecarui serial si, exact ca la
-        metodele precedente, adauga intr-o lista toate filmele/serialele care
-        respecta cele doua filtre (an si genuri). In final, sortare.
-
-    * clasa QueryVideosMostViewed - contine metoda "cauta_videouri_vizualizari",
-        care seteaza numarul total de vizualizari al fiecarui film/serial,
-        adauga intr-o lista filmele/ serialele care au anul si genurile din
-        filtre, in final realizeaza o sortare avand ca prim criteriu numarul
-        de vizualizari.
-
-    * clasa QueryUsersRatings - contine metoda "cauta_users", care seteaza
-        campul "nr_total_ratinguri_date" al fiecarui user si realizeaza o
-        sortare a utilizatorilor in functie de numarul de ratinguri date.
-
-    * clasa RecommendationStandard - contine metoda "recomanda_primul_nevazut"
-        care parcurge lista de filme, apoi pe cea de seriale din baza de date
-        pana cand gaseste un video nevizualizat
-
-    * clasa RecommendationBestUnseen- contine metoda "recomanda_best_unseen"
-        care formeaza o lista cu toate videourile nevizualizate de userul
-        din comanda, seteaza campul de "rating" din clasa ShowInput,
-        calculeaza cel mai bun rating si intoarce primul video din baza de
-        date care are ratingul egal cu cel calculat.
-
     * clasa RecommendationPopular - contine metoda "recomanda_popular", care
         seteaza numarul de vizualizari ale fiecarui film/serial, apoi
         calculeaza numarul de vizualizari pentru fiecare gen in parte
@@ -129,8 +78,16 @@ Am implementat urmatoarele noi clase:
 | **CommandView** | metoda _**comanda_vizualizare**_ - incrementeaza numarul de vizualizari ale unui video |
 | **CommandRating** | metoda _**comanda_rating**_ - adauga rating unui film/sezon vizualizat, actualizeaza campurile de _number_of_ratings_movies_ si _number_of_ratings_seriale_ ale userului |
 | **QueryAverage** | metoda **_cautare_medie_ratinguri_** - seteaza campurile _rating_ (la seriale), _average_ratings_ la sezoane, _average_rating_ la filme si _media_ratingurilor_ la actori; realizeaza sortarea prin intermediul Comparatorului |
-| **QueryAwards** | metoda _**cautare_premii**_ - calculeaza numarul total de premii ale unui actor, cauta in lista sa de premii acele premii specificate in comanda, seteaza campul _number_of_awards_, foloseste Comparator pentru a realiza sortarea ceruta |
-| **QueryFilterDescription** | metoda _**cautare_cuvinte_cheie**_ - cauta in descrierea actorului cuvintele cheie din comanda, le adauga pe cele gasite intr-o lista, elimina duplicatele din lista prin intermediul clasei _HashSet_; daca lista contine exact atatea cuvinte cate sunt in filtrul comenzii, adaug actorul intr-o lista de actori cautati, pe care in final o sortez folosind un Comparator; am folosit metoda _split_ pentru a parcurge cuvant cu cuvant descrierea fiecarui actor |
+| **QueryAwards** | metoda _**cautare_premii**_ - calculeaza numarul total de premii ale unui actor, cauta in lista sa de premii acele premii specificate in comanda, seteaza campul _number_of_awards_, foloseste _Comparator_ pentru a realiza sortarea ceruta |
+| **QueryFilterDescription** | metoda _**cautare_cuvinte_cheie**_ - cauta in descrierea actorului cuvintele cheie din comanda, le adauga pe cele gasite intr-o lista, elimina duplicatele din lista prin intermediul clasei _HashSet_; daca lista contine exact atatea cuvinte cate sunt in filtrul comenzii, adaug actorul intr-o lista de actori cautati, pe care in final o sortez folosind un _Comparator_; am folosit metoda _split_ pentru a parcurge cuvant cu cuvant descrierea fiecarui actor |
+| **QueryVideosRating** | metoda _**cauta_videouri_rating**_ - mai intai seteaza rating-ul mediu pentru fiecare video (exact ca in metoda din _QueryAverage_), apoi parcurge lista de filme/seriale si le adauga intr-o lista pe cele care au anul si genul din comanda; am considerat si cazurile in care ambele filtre sunt nule (sau cel putin unul dintre ele); in final, metoda sorteaza filmele/ serialele folosind un _Comparator_ |
+| **QueryVideosFavorite** | metoda _**cauta_videouri_favorite**_ - parcurge lista de filme/seriale, apoi parcurge toate listele de _favorite_ si numara aparitiile unui video prin liste; seteaza campul _numar de voturi_ atat pentru filme, cat si pentru seriale; adaug intr-o lista toate filmele/ serialele care au toate genurile si anul din comanda (din nou, cazuri pentru filtre nule) si sortez lista prin intermediul _Comparatorului_ dupa cele doua criterii din enunt |
+| **QueryVideosLongest** | metoda **_cauta_videouri_durata_** - seteaza campul de "durata" al fiecarui serial si, exact ca la metodele precedente, adauga intr-o lista toate filmele/serialele care respecta cele doua filtre (an si genuri); in final, sortare |
+| **QueryVideosMostViewed** | metoda _**cauta_videouri_vizualizari**_ - seteaza numarul total de vizualizari al fiecarui film/serial, adauga intr-o lista filmele/ serialele care au anul si genurile din filtre, in final realizeaza o sortare avand ca prim criteriu numarul de vizualizari |
+| **QueryUsersRatings** | metoda **_cauta_users_** - seteaza campul _nr_total_ratinguri_date_ al fiecarui user si realizeaza o sortare a utilizatorilor in functie de numarul de ratinguri date |
+| **RecommendationStandard** | metoda _recomanda_primul_nevazut_ - parcurge lista de filme, apoi pe cea de seriale din baza de date pana cand gaseste un video nevizualizat |
+| **RecommendationBestUnseen** | metoda _**recomanda_best_unseen**_ - formeaza o lista cu toate videourile nevizualizate de userul din comanda, seteaza campul de _rating_ din clasa _ShowInput_, calculeaza cel mai bun rating si intoarce primul video din baza de date care are ratingul egal cu cel calculat |
+| 
 
 
 
