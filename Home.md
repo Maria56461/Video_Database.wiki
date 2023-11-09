@@ -61,4 +61,10 @@ Mesajul intors de fiecare actiune a fost adaugat in _arrayResult_ prin intermedi
 
 ## Testing
 
+The **_Main_** class runs the checker on your implementation.
+
+Run _**Main**_ to test your implementation from the _IDE_ or from _command line_.
+
+Run the _main_ method from _**Test**_ class with the name of the input file from the command line and the result will be written to the _**out.txt**_ file. Thus, you can compare this result with _**ref**_.
+
 ![image](https://static.amazon.jobs/teams/53/thumbnails/IMDb_Jobs_Header_Mobile.jpg?1501027253)
